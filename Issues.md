@@ -1,0 +1,1 @@
+- [Symfony git init error](https://github.com/babeuloula/docker-symfony/wiki/Symfony-git-init-error)
